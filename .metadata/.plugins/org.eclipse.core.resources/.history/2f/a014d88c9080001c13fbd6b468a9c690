@@ -1,0 +1,14 @@
+package Lab3;
+import java.util.Scanner;
+public class Lettergradetonumber {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Scanner input = new Scanner(System.in);
+		
+		System.out.println("Enter the character from A,B,C,D to F : ");
+		
+		if ()
+	}
+
+}

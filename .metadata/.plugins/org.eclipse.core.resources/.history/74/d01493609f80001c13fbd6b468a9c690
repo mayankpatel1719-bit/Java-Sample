@@ -1,0 +1,30 @@
+package Lab3;
+import java.util.Scanner;
+public class Vowelorconsonent {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		String l;
+		char c;
+		Scanner check = new Scanner(System.in);
+		System.out.println("Enter a letter: ");
+		
+		l = check.next();
+		c = l.charAt(0);
+		// why program uses charAt(0) is that program needs only one character but not a whole string.
+		c = Character.toUpperCase(c);
+		// character can be either uppercase or lowercase but code considers both cases.
+		
+		if( c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u' ) {
+			System.out.println("Entered letter " + c + " is a Vowel.");
+		}
+		else if(( c >= 'a' && c <= 'z')){
+			System.out.println("Entered letter " + c + " is a Consonent.");
+		}
+		else {
+			System.out.println("Entered input " + c + " is invalid. Please enter valid input.");
+		}
+		check.close();
+	}
+
+}
